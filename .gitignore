@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+data/*
+!data/gh-7d.json
+!data/gh-30d.json
+!data/gh-90d.json
+output/
